@@ -1,7 +1,5 @@
 # Library Management System
 
-# Library Management System
-
 A console-based Library Management System built in Java to practice Object-Oriented Programming concepts.
 
 ## Features (Tested)
